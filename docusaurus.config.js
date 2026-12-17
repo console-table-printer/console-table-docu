@@ -98,7 +98,7 @@ module.exports = {
           ],
           // this enabled the edit button for documentation
           editUrl:
-            "https://github.com/console-table-printer/console-table-docu/blob/master/",
+            "https://github.com/console-table-printer/console-table-docu/blob/main/",
         },
         theme: {
           customCss: require.resolve("./src/css/custom.css"),
