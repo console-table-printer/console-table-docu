@@ -37,4 +37,4 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-title/screenshot.2.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-title/screenshot-v2.png')}/>

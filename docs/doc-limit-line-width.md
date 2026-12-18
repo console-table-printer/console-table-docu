@@ -50,7 +50,7 @@ p.addRow(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-limit-line-width/screenshot1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-limit-line-width/screenshot1-v2.png')}/>
 
 ## minLen
 
@@ -106,4 +106,4 @@ p.addRow(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-limit-line-width/screenshot2.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-limit-line-width/screenshot2-v2.png')}/>

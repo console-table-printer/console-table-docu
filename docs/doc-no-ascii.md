@@ -33,4 +33,4 @@ const ret = p.render();
 console.log(ret);
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-no-ascii/screenshot-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-no-ascii/screenshot-v2.png')}/>

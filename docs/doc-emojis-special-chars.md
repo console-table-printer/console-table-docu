@@ -29,7 +29,7 @@ bundle.addRows([
 bundle.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-emojis-special-chars/screenshot.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-emojis-special-chars/screenshot-v2.png')}/>
 
 ## Newlines in cells
 
@@ -85,7 +85,7 @@ p.printTable();
 
 This will produce a table with multiline content in various formats:
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-emojis-special-chars/screenshot-newlines-2.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-emojis-special-chars/screenshot-newlines-v2.png')}/>
 
 You can use this feature to:
 - Display multi-line text in a structured way

@@ -24,7 +24,7 @@ table.addRow({ amount: 6, name: "Total" });
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-row-divider/screenshot-basic-divider-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-row-divider/screenshot-basic-divider-v2.png')}/>
 
 ### Multiple Sections
 
@@ -50,7 +50,7 @@ table.addRow({ category: "Total Items", item: "6", price: 3.55 });
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-row-divider/screenshot-multiple-sections-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-row-divider/screenshot-multiple-sections-v2.png')}/>
 
 ### Using with Computed Values
 
@@ -76,6 +76,6 @@ table.addRow({
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-row-divider/screenshot-computed-values-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-row-divider/screenshot-computed-values-v2.png')}/>
 
 The separator option helps create clear visual breaks in your data, making it easier to read and understand the different sections of your table. 

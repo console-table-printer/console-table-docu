@@ -33,7 +33,7 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-table-instance-creation/screenshot-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-table-instance-creation/screenshot-v2.png')}/>
 
 ## Table instance creation
 

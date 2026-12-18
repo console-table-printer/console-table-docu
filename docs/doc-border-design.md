@@ -8,7 +8,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 You can configure the border of the table by passing style in Table constructor
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-border-design/fat.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-border-design/fat-v2.png')}/>
 
 ```js
 import { Table } from 'console-table-printer';
@@ -70,7 +70,7 @@ p.printTable();
 
 You can also have colored borders combining with 'chalk' library from npm
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-border-design/fat-blue.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-border-design/fat-blue-v2.png')}/>
 
 ```js
 // highlight-next-line

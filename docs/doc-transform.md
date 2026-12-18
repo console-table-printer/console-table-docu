@@ -31,7 +31,7 @@ p.addRow({ original: 'test', uppercase: 'test' });
 
 p.printTable();
 ```
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-transform/ExampleUpper.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-transform/ExampleUpper-v2.png')}/>
 
 ## Currency Formatting
 
@@ -61,4 +61,4 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-transform/ExamplePrice.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-transform/ExamplePrice-v2.png')}/>

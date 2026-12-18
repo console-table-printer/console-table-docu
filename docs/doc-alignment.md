@@ -34,7 +34,7 @@ p.addRow(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-alignment/screenshot.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-alignment/screenshot-v2.png')}/>
 
 ## possible `alignment` values for columns
 

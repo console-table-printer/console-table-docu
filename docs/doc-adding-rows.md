@@ -26,7 +26,7 @@ p.addRow({ Serial: 3, text: "rosa hemd wie immer", value: 100 });
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-single-row-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-single-row-v2.png')}/>
 
 ## Batch Row Adding
 
@@ -43,7 +43,7 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-batch-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-batch-v2.png')}/>
 
 ## Chained Row adding
 
@@ -67,6 +67,8 @@ p.addRow({ Weight: "1kg", text: "red wine", value: 10.212 })
 p.printTable();
 ```
 
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-chained-rows.png')}/>
+
 ## Clearing Rows
 
 Use `clearRows()` when you want to remove the current row data and reuse the same table instance. The table keeps its columns and configuration, so you can add fresh rows without rebuilding the table.
@@ -87,6 +89,8 @@ const p = new Table(["id", "status"])
 p.printTable();
 ```
 
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-clear-rows.png')}/>
+
 Rows added during table creation can also be cleared.
 
 ```javascript
@@ -104,5 +108,7 @@ p.clearRows().addRow({ task: "deploy", state: "done" });
 
 p.printTable();
 ```
+
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-adding-rows/screenshot-clear-initial-rows.png')}/>
 
 After calling `clearRows()`, rendering the table shows the existing headers with an empty body until new rows are added.
