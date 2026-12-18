@@ -47,7 +47,7 @@ ctp -i '[{ "id":3, "text":"like" }, {"id":4, "text":"tea"}]'
 
 Output:
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-cli-install-quick-start/quick-print.v3.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-cli-install-quick-start/quick-print-v4.png')}/>
 
 You can also pipe the input from stdin
 

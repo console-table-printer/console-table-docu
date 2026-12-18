@@ -53,4 +53,4 @@ p.addRow(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-column-title/screenshot.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-column-title/screenshot-v2.png')}/>

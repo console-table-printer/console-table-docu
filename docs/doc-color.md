@@ -36,7 +36,7 @@ p.addRow(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-color/screenshot-colored.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-color/screenshot-colored-v2.png')}/>
 
 ## Batch Row coloring
 
@@ -59,7 +59,7 @@ p.addRows(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-color/screenshot-colored-batch.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-color/screenshot-colored-batch-v2.png')}/>
 
 
 ## possible `color` values for rows/columns
@@ -108,4 +108,4 @@ p.addRow(
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-color/screenshot-custom-colored-2.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-color/screenshot-custom-colored-v2.png')}/>

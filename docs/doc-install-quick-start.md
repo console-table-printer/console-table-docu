@@ -30,4 +30,4 @@ printTable(testCases);
 
 Output:
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-install-quick-start/quick-print-1.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-install-quick-start/quick-print-v2.png')}/>

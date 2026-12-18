@@ -40,7 +40,7 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-enable-disable-col/enable.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-enable-disable-col/enable-v2.png')}/>
 
 ## Disable
 
@@ -76,4 +76,4 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-enable-disable-col/disable.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-enable-disable-col/disable-v2.png')}/>

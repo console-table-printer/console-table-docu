@@ -4,6 +4,8 @@ title: Core Functions
 sidebar_label: Core Functions
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 # Core Functions
 
 This section covers the main functions for creating and printing tables.
@@ -32,6 +34,8 @@ const data = [
 printTable(data);
 ```
 
+<img alt="Screenshot" src={useBaseUrl('img/examples/api-core-functions/print-table.png')}/>
+
 **With Options:**
 ```javascript
 import { printTable } from 'console-table-printer';
@@ -51,6 +55,8 @@ printTable(data, {
   title: "User List"
 });
 ```
+
+<img alt="Screenshot" src={useBaseUrl('img/examples/api-core-functions/print-table-options.png')}/>
 
 ## Table Constructor
 
@@ -205,3 +211,5 @@ table.addRow({ id: 3, name: "Bob Wilson", age: 35 });
 // Print the table
 table.printTable();
 ```
+
+<img alt="Screenshot" src={useBaseUrl('img/examples/api-core-functions/complete-example.png')}/>

@@ -29,7 +29,7 @@ p.addRow({ index: 4, text: "some more shit", value: 20 }, { color: "cyan" });
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/sort.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/sort-v2.png')}/>
 
 ## Filter
 
@@ -54,7 +54,7 @@ p.addRow({ index: 4, text: "some more shit", value: 20 }, { color: "cyan" });
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/filter.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/filter-v2.png')}/>
 
 ## Advanced Sorting and Filtering
 
@@ -90,7 +90,7 @@ table.addRows([
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/multi-level-sort.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/multi-level-sort-v2.png')}/>
 
 ### Complex Filtering
 
@@ -126,4 +126,4 @@ table.addRows([
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/complex-filter.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-sort-filter/complex-filter-v2.png')}/>

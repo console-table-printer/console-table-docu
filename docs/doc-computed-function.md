@@ -62,7 +62,7 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/screenshot.2.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/screenshot-v2.png')}/>
 
 ## Using All Parameters
 
@@ -115,7 +115,7 @@ p.addRows([
 p.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/screenshot-complicated-2.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/screenshot-complicated-v2.png')}/>
 
 This example shows:
 1. Using `row` to check if a student passed
@@ -160,7 +160,7 @@ table.addRows([
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/ScreenshotRow-Index-for-Ranking.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/ScreenshotRow-Index-for-Ranking-v2.png')}/>
 
 ### Complex Computations with Multiple Subjects
 
@@ -213,4 +213,4 @@ table.addRows([
 table.printTable();
 ```
 
-<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/Screenshot-multiple-subjects.png')}/>
+<img alt="Screenshot" src={useBaseUrl('img/examples/doc-computed-function/Screenshot-multiple-subjects-v2.png')}/>
