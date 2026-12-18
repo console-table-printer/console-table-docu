@@ -1,6 +1,7 @@
 {
   "name": "console-table-docu",
   "version": "0.0.0",
+  "license": "MIT",
   "private": true,
   "scripts": {
     "start": "docusaurus start",
