@@ -70,6 +70,10 @@ module.exports = {
           title: "More",
           items: [
             {
+              label: "Privacy",
+              to: "privacy",
+            },
+            {
               label: "GitHub",
               href: "https://github.com/console-table-printer/console-table-printer",
             },
