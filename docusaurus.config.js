@@ -8,6 +8,10 @@ module.exports = {
   favicon: "img/favicon.ico",
   organizationName: "Console Styles", // Usually your GitHub org/user name.
   projectName: "docusaurus", // Usually your repo name.
+  customFields: {
+    // Public Cloudflare Turnstile site key, set in Netlify. Without it the contact form stays disabled.
+    turnstileSiteKey: process.env.TURNSTILE_SITE_KEY || "",
+  },
   themeConfig: {
     announcementBar: {
       id: "support",
@@ -72,6 +76,10 @@ module.exports = {
             {
               label: "Privacy",
               to: "privacy",
+            },
+            {
+              label: "Contact",
+              to: "contact",
             },
             {
               label: "GitHub",

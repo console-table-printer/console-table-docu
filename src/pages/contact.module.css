@@ -1,0 +1,41 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 36rem;
+}
+
+.form input,
+.form textarea {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font: inherit;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.form button {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+.widget {
+  min-height: 65px;
+  margin-top: 0.5rem;
+}
+
+.error {
+  color: var(--ifm-color-danger);
+}
+
+.note {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+}
