@@ -4,39 +4,38 @@ title: Privacy
 
 # Privacy
 
-Last updated: December 18, 2026
+This site has no accounts, forms, comments, tracking cookies, analytics scripts or ads, and it does not load third-party scripts, fonts or trackers. This page explains what data is processed when you visit it.
+
+Last updated: December 19, 2026
 
 ## Who is responsible
 
-This site is run by Nahiyan Kamal, who is responsible for the processing of personal data described here (the "controller" under the GDPR).
+Nahiyan Kamal, Munich, Germany, is responsible for this website.
 
-Contact: [jaissatai8@gmail.com](mailto:jaissatai8@gmail.com)
+Email: [contact.ctp.service075@simplelogin.com](mailto:contact.ctp.service075@simplelogin.com)
 
-## What is processed
+## Email forwarding by SimpleLogin
 
-The site is hosted by Netlify. When you visit, Netlify processes technical data such as your IP address, browser type, the pages you request and the time of the request, to deliver and secure the site. I can view these request logs in Netlify's dashboard to fix errors and see which pages are used. I do not use them to identify you.
+- **Provider:** SimpleLogin, a service of Proton AG, Switzerland
+- **Purpose:** My contact email mentioned above is a SimpleLogin alias that forwards emails to my personal inbox.
+- **Data:** Your email address and your message, only if you email me
+- **Legal basis:** Legitimate interest, Art. 6(1)(f) GDPR
+- **International transfers:** Switzerland has an EU adequacy decision (Art. 45 GDPR).
 
-This site has no accounts, forms or comments, and it does not load third-party scripts, fonts or trackers.
+## Hosting by Netlify
 
-## Legal basis
+- **Provider:** Netlify, Inc., USA, under its [Data Processing Agreement](https://www.netlify.com/gdpr-ccpa/)
+- **Purpose:** To deliver the site, keep it secure, fix errors and see which pages are used
+- **Data:** Technical data your browser sends when you open a page, such as your IP address, browser type, the requested page and the time of the request
+- **Legal basis:** Legitimate interest, Art. 6(1)(f) GDPR
+- **Retention:** Logs are kept only as long as Netlify needs them, according to Netlify's retention policy. I do not keep separate copies or use them to identify you.
+- **International transfers:** Netlify participates in the EU-US Data Privacy Framework and also uses the EU Standard Contractual Clauses. See [Netlify's privacy statement](https://www.netlify.com/privacy/).
 
-My legitimate interest in delivering the site securely and understanding how it is used (Art. 6(1)(f) GDPR).
+## Settings in your browser
 
-## Recipients
-
-Netlify, Inc. processes this data on my behalf under its Data Processing Agreement. See [Netlify's privacy statement](https://www.netlify.com/privacy/) and [GDPR page](https://www.netlify.com/gdpr-ccpa/).
-
-## Transfers outside the EU
-
-Netlify is a US company, so data may be processed in the United States. Netlify is certified under the EU-U.S. Data Privacy Framework, for which the European Commission has issued an adequacy decision, and also uses the European Commission's Standard Contractual Clauses.
-
-## How long data is kept
-
-Server logs and analytics data are kept only as long as Netlify needs them to operate, secure and report on the site, in line with Netlify's retention policy. I do not keep separate copies.
-
-## Cookies and local storage
-
-This site sets no tracking or advertising cookies. Your browser's local storage may keep display choices, such as the color theme, a closed announcement bar or your preferred package manager. This storage is strictly necessary for features you use, stays on your device and is never sent to me.
+- **Purpose:** To remember display choices such as the color theme, a closed announcement bar or your preferred package manager
+- **Where:** Your browser's local storage. This data never leaves your device.
+- **Deletion:** You can clear it anytime in your browser settings.
 
 ## Links to other sites
 
@@ -44,17 +43,11 @@ Links to GitHub, npm and other sites lead to services with their own privacy pol
 
 ## Your rights
 
-Under the GDPR you have the right to:
+You have the right to access, correct, delete, or restrict the processing of your personal data, and to data portability where the legal conditions are met. You can also complain to a data protection authority, in particular in the EU country where you live or work.
 
-- access the personal data held about you (Art. 15)
-- have it corrected (Art. 16) or deleted (Art. 17)
-- restrict its processing (Art. 18)
-- receive it in a portable format (Art. 20)
-- complain to a data protection supervisory authority, in particular in the EU country where you live or work (Art. 77)
+## Right to object
 
-**Right to object (Art. 21):** you may object at any time, on grounds relating to your particular situation, to processing based on legitimate interest.
-
-To use any of these rights, email [jaissatai8@gmail.com](mailto:jaissatai8@gmail.com).
+You can object at any time, for reasons arising from your particular situation, to processing based on legitimate interest (Art. 21 GDPR). Just email me at the address above.
 
 ## Other information
 
