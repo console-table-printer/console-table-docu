@@ -31,17 +31,3 @@ printTable(testCases);
 Output:
 
 <img alt="Screenshot" src={useBaseUrl('img/examples/doc-install-quick-start/quick-print-v2.png')}/>
-
-
-## Feature tour
-
-The same table, changed step by step with table options:
-
-<img alt="Animated tour of console-table-printer features" src={useBaseUrl('img/examples/doc-install-quick-start/features-demo-v1.gif')} width="660"/>
-
-- [Colors](/docs/doc-color): color rows or whole columns
-- [Alignment](/docs/doc-alignment) and [column titles](/docs/doc-column-title)
-- [Transform functions](/docs/doc-transform): format values, such as prices or star ratings
-- [Computed columns](/docs/doc-computed-function): add values calculated from each row
-- [Sort and filter](/docs/doc-sort-filter)
-- [Border design](/docs/doc-border-design) and [row dividers](/docs/doc-row-divider)

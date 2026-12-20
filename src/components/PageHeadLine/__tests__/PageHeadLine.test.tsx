@@ -40,6 +40,12 @@ describe('PageHeadLine Component', () => {
     expect(link).toHaveAttribute('href', 'docs');
   });
 
+  it('renders the feature demo animation', () => {
+    render(<PageHeadLine />);
+    const demo = screen.getByAltText('Animated tour of console-table-printer features');
+    expect(demo).toHaveAttribute('src', 'img/features-demo-v1.gif');
+  });
+
   it('renders colored words in order', () => {
     render(<PageHeadLine />);
     const coloredWords = screen.getAllByText(/colorful Tables|JSON string/);

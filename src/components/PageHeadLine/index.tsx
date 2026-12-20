@@ -23,6 +23,15 @@ const ProductLogo = () => (
   />
 );
 
+const FeatureDemo = () => (
+  <img
+    className={styles.FeatureDemo}
+    width={660}
+    alt="Animated tour of console-table-printer features"
+    src={useBaseUrl("img/features-demo-v1.gif")}
+  />
+);
+
 const PageHeadLine = () => {
   return (
     <div className={styles.Headline}>
@@ -35,6 +44,7 @@ const PageHeadLine = () => {
           <ColoredText text=" JSON string" />
         </h1>
         <GetStartedButton />
+        <FeatureDemo />
       </div>
     </div>
   );
