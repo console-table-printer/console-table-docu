@@ -17,6 +17,7 @@ const FeatureDemo = () => (
   <img
     className={styles.FeatureDemo}
     width={660}
+    height={530}
     alt="Animated tour of console-table-printer features"
     src={useBaseUrl("img/features-demo-v2.gif")}
   />
