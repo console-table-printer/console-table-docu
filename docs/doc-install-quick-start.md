@@ -10,7 +10,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ## Installation
 
 ```bash npm2yarn
-yarn add console-table-printer
+npm install console-table-printer
 ```
 
 ## Basic Example
