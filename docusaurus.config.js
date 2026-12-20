@@ -84,7 +84,7 @@ module.exports = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Nahiyan Kamal under MIT License. Built with Docusaurus.`,
+      copyright: `Copyright © 2019-${new Date().getFullYear()} Nahiyan Kamal under MIT License. Built with Docusaurus.`,
     },
   },
   presets: [
