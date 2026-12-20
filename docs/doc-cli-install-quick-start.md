@@ -22,7 +22,7 @@ Printing Simple Table on your bash terminal. It's useful when you want to presen
 <TabItem value="npm">
 
 ```bash
-yarn global add table-printer-cli
+npm install -g table-printer-cli
 ```
 
 </TabItem>
