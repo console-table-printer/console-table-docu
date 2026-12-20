@@ -31,11 +31,13 @@ Email: [contact.ctp.service075@simplelogin.com](mailto:contact.ctp.service075@si
 - **Retention:** Logs are kept only as long as Netlify needs them, according to Netlify's retention policy. I do not keep separate copies or use them to identify you.
 - **International transfers:** Netlify participates in the EU-US Data Privacy Framework and also uses the EU Standard Contractual Clauses. See [Netlify's privacy statement](https://www.netlify.com/privacy/).
 
-## Settings in your browser
+## Preferences saved on your device
 
-- **Purpose:** To remember display choices such as the color theme, a closed announcement bar or your preferred package manager
-- **Where:** Your browser's local storage. This data never leaves your device.
-- **Deletion:** You can clear it anytime in your browser settings.
+This site remembers some choices you make, so you do not have to make them again on your next visit.
+
+- **What is saved:** Display choices such as light or dark mode, a closed announcement bar or your preferred package manager
+- **Where:** In your browser's local storage on your device. This data is never sent to me or anyone else.
+- **Deletion:** Clear this site's data in your browser at any time.
 
 ## Links to other sites
 
