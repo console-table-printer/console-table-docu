@@ -6,11 +6,20 @@
 
 .HeadlineSub {
   margin: 0 auto;
-  max-width: 1100px;
+  max-width: 1300px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.HeadlineIntro {
+  flex: 1 1 420px;
 }
 
 .HeadlineText {
-  font-size: 60px;
+  font-size: 48px;
   color: white;
 }
 
@@ -33,15 +42,10 @@
   color: rgb(50, 120, 230);
 }
 
-.ProductLogoHomePage {
-  float: right;
-  width: 200px;
-}
-
 .FeatureDemo {
-  display: block;
-  margin: 40px auto 0;
-  max-width: 100%;
+  flex: 1 1 500px;
+  min-width: 0;
+  max-width: 660px;
   height: auto;
   border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
