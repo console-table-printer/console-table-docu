@@ -12,7 +12,7 @@ describe('Homepage before hydration', () => {
 
     cy.get('main img[alt^="Animated tour"]')
       .should('have.attr', 'width', '660')
-      .and('have.attr', 'height', '530');
+      .and('have.attr', 'height', '660');
     cy.get('main section img').should('have.length', 3).each(($image) => {
       cy.wrap($image)
         .should('have.attr', 'width', '200')

@@ -37,7 +37,7 @@ describe('PageHeadLine Component', () => {
   it('renders the feature demo animation', () => {
     render(<PageHeadLine />);
     const demo = screen.getByAltText('Animated tour of console-table-printer features');
-    expect(demo).toHaveAttribute('src', 'img/features-demo-v2.gif');
+    expect(demo).toHaveAttribute('src', 'img/features-demo-v3.gif');
   });
 
   it('renders colored words in order', () => {
