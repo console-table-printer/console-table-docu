@@ -28,16 +28,16 @@ describe('PageHeadLine Component', () => {
     expect(screen.getByText('JSON string')).toBeInTheDocument();
   });
 
-  it('renders the logo with correct props', () => {
-    render(<PageHeadLine />);
-    const logo = screen.getByAltText('CTP Logo');
-    expect(logo).toHaveAttribute('src', 'img/logo.ico');
-  });
-
   it('renders the get started button with correct link', () => {
     render(<PageHeadLine />);
     const link = screen.getByText('GET STARTED');
     expect(link).toHaveAttribute('href', 'docs');
+  });
+
+  it('renders the feature demo animation', () => {
+    render(<PageHeadLine />);
+    const demo = screen.getByAltText('Animated tour of console-table-printer features');
+    expect(demo).toHaveAttribute('src', 'img/features-demo-v2.gif');
   });
 
   it('renders colored words in order', () => {
@@ -49,10 +49,8 @@ describe('PageHeadLine Component', () => {
 
   it('has correct structure and nesting', () => {
     render(<PageHeadLine />);
-    // Logo should be before text
-    const logo = screen.getByAltText('CTP Logo');
     const getStarted = screen.getByText('GET STARTED');
-    expect(logo).toBeInTheDocument();
     expect(getStarted).toBeInTheDocument();
+    expect(screen.queryByAltText('CTP Logo')).not.toBeInTheDocument();
   });
 }); 

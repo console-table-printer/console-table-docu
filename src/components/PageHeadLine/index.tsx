@@ -13,13 +13,13 @@ const GetStartedButton = () => (
   </div>
 );
 
-const ProductLogo = () => (
+const FeatureDemo = () => (
   <img
-    className={styles.ProductLogoHomePage}
-    width={200}
-    height={200}
-    alt="CTP Logo"
-    src={useBaseUrl("img/logo.ico")}
+    className={styles.FeatureDemo}
+    width={660}
+    height={530}
+    alt="Animated tour of console-table-printer features"
+    src={useBaseUrl("img/features-demo-v2.gif")}
   />
 );
 
@@ -27,14 +27,16 @@ const PageHeadLine = () => {
   return (
     <div className={styles.Headline}>
       <div className={styles.HeadlineSub}>
-        <h1 className={styles.HeadlineText}>
-          <ProductLogo />
-          <UnColoredText text="Print" />
-          <ColoredText text=" colorful Tables" />
-          <UnColoredText text=" on Console, directly from" />
-          <ColoredText text=" JSON string" />
-        </h1>
-        <GetStartedButton />
+        <div className={styles.HeadlineIntro}>
+          <h1 className={styles.HeadlineText}>
+            <UnColoredText text="Print" />
+            <ColoredText text=" colorful Tables" />
+            <UnColoredText text=" on Console, directly from" />
+            <ColoredText text=" JSON string" />
+          </h1>
+          <GetStartedButton />
+        </div>
+        <FeatureDemo />
       </div>
     </div>
   );
