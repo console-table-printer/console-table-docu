@@ -59,7 +59,7 @@ describe("Link Tests", () => {
 
   describe("Documentation Page Links", () => {
     beforeEach(() => {
-      cy.contains("GET STARTED").click();
+      cy.contains("READ THE DOCS").click();
     });
 
     it("should have working sidebar navigation links", () => {

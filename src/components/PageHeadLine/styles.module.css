@@ -43,10 +43,24 @@
 }
 
 .FeatureDemo {
-  flex: 1 1 500px;
-  min-width: 0;
-  max-width: 660px;
+  width: 100%;
+  max-width: 1300px;
   height: auto;
   border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.DemoRow {
+  /* primary-blue tint: sets the demo row apart from the dark headline and the plain features row */
+  background-color: rgba(50, 120, 230, 0.12);
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.Badges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
 }

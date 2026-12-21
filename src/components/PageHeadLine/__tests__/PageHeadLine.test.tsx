@@ -30,14 +30,26 @@ describe('PageHeadLine Component', () => {
 
   it('renders the get started button with correct link', () => {
     render(<PageHeadLine />);
-    const link = screen.getByText('GET STARTED');
+    const link = screen.getByText('READ THE DOCS');
     expect(link).toHaveAttribute('href', 'docs');
   });
 
   it('renders the feature demo animation', () => {
     render(<PageHeadLine />);
     const demo = screen.getByAltText('Animated tour of console-table-printer features');
-    expect(demo).toHaveAttribute('src', 'img/features-demo-v2.gif');
+    expect(demo).toHaveAttribute('src', 'img/features-demo-v4.gif');
+  });
+
+  it('renders the GitHub stars and weekly downloads badges with links', () => {
+    render(<PageHeadLine />);
+    expect(screen.getByAltText('GitHub stars').closest('a')).toHaveAttribute(
+      'href',
+      'https://github.com/console-table-printer/console-table-printer'
+    );
+    expect(screen.getByAltText('npm downloads per week').closest('a')).toHaveAttribute(
+      'href',
+      'https://www.npmjs.com/package/console-table-printer'
+    );
   });
 
   it('renders colored words in order', () => {
@@ -49,7 +61,7 @@ describe('PageHeadLine Component', () => {
 
   it('has correct structure and nesting', () => {
     render(<PageHeadLine />);
-    const getStarted = screen.getByText('GET STARTED');
+    const getStarted = screen.getByText('READ THE DOCS');
     expect(getStarted).toBeInTheDocument();
     expect(screen.queryByAltText('CTP Logo')).not.toBeInTheDocument();
   });

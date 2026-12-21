@@ -11,8 +11,8 @@ describe('Homepage before hydration', () => {
     cy.visit('/');
 
     cy.get('main img[alt^="Animated tour"]')
-      .should('have.attr', 'width', '660')
-      .and('have.attr', 'height', '530');
+      .should('have.attr', 'width', '1360')
+      .and('have.attr', 'height', '560');
     cy.get('main section img').should('have.length', 3).each(($image) => {
       cy.wrap($image)
         .should('have.attr', 'width', '200')
@@ -25,7 +25,7 @@ describe('Homepage before hydration', () => {
       .and('have.css', 'color', 'rgb(255, 255, 255)');
     cy.contains('main h1 span', 'colorful Tables')
       .should('have.css', 'color', 'rgb(50, 120, 230)');
-    cy.contains('main a', 'GET STARTED')
+    cy.contains('main a', 'READ THE DOCS')
       .should('have.css', 'border-top-width', '2px');
     cy.get('main section').should('have.css', 'display', 'flex');
   });
