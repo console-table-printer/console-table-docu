@@ -132,7 +132,7 @@ describe("Testing Each Documentation Page", () => {
   beforeEach(() => {
     // Go to docs page before each test
     cy.visit("/");
-    cy.contains("GET STARTED").click();
+    cy.contains("READ THE DOCS").click();
   });
 
   pages.forEach((page: PageTestInterface) => {

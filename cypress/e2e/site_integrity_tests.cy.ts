@@ -9,7 +9,7 @@ describe("Site Integrity Tests", () => {
 
   describe("Basic Navigation", () => {
     it("should navigate to documentation", () => {
-      cy.contains("GET STARTED").click();
+      cy.contains("READ THE DOCS").click();
       cy.url().should("include", "/docs");
       cy.contains("Installation").should("exist");
     });
@@ -17,7 +17,7 @@ describe("Site Integrity Tests", () => {
 
   describe("Documentation Structure", () => {
     beforeEach(() => {
-      cy.contains("GET STARTED").click();
+      cy.contains("READ THE DOCS").click();
     });
 
     it("should have basic documentation elements", () => {
@@ -60,7 +60,7 @@ describe("Site Integrity Tests", () => {
 
   describe("Sidebar Navigation", () => {
     beforeEach(() => {
-      cy.contains("GET STARTED").click();
+      cy.contains("READ THE DOCS").click();
     });
 
     const mainPages: MainPage[] = [

@@ -5,12 +5,12 @@ describe("Integration Tests", () => {
 
   it("Home page is loaded", () => {
     // homepage get started button
-    cy.contains("GET STARTED");
+    cy.contains("READ THE DOCS");
   });
 
   it("Docs Pages Works: Default Page", () => {
     // homepage get started button clicked
-    cy.contains("GET STARTED").click();
+    cy.contains("READ THE DOCS").click();
 
     // show default docs page
     const expectedTexts: string[] = [
@@ -29,7 +29,7 @@ describe("Integration Tests", () => {
 
   it("Docs Pages Works: Quick Start", () => {
     // homepage get started button clicked
-    cy.contains("GET STARTED").click();
+    cy.contains("READ THE DOCS").click();
 
     // Navigate through the sidebar link. The page title is "Quick Start",
     // but the docs page also has footer links with the same text.
