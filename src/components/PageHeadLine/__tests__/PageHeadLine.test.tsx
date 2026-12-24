@@ -36,8 +36,8 @@ describe('PageHeadLine Component', () => {
 
   it('renders the feature demo animation', () => {
     render(<PageHeadLine />);
-    const demo = screen.getByAltText('Animated tour of console-table-printer features');
-    expect(demo).toHaveAttribute('src', 'img/features-demo-v4.gif');
+    const demo = screen.getByAltText('Animated demo: the same JSON data printed as a table in different styles');
+    expect(demo).toHaveAttribute('src', 'img/features-demo-v5.gif');
   });
 
   it('renders the GitHub stars and weekly downloads badges with links', () => {

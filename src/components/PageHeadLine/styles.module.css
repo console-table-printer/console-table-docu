@@ -1,12 +1,12 @@
 .Headline {
   background-color: #2b3137;
-  padding: 50px;
+  padding: 50px 1rem;
   text-align: center;
 }
 
 .HeadlineSub {
   margin: 0 auto;
-  max-width: 1300px;
+  max-width: 1200px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -15,7 +15,7 @@
 }
 
 .HeadlineIntro {
-  flex: 1 1 420px;
+  flex: 1 1 360px;
 }
 
 .HeadlineText {
@@ -43,18 +43,13 @@
 }
 
 .FeatureDemo {
-  width: 100%;
-  max-width: 1300px;
+  /* JSON above table GIF: sits beside the text, wraps below it on narrow screens */
+  flex: 2 1 420px;
+  min-width: 0;
+  max-width: 560px;
   height: auto;
   border-radius: 10px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-}
-
-.DemoRow {
-  /* primary-blue tint: sets the demo row apart from the dark headline and the plain features row */
-  background-color: rgba(50, 120, 230, 0.12);
-  padding: 2rem 1rem;
-  text-align: center;
 }
 
 .Badges {

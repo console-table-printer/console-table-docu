@@ -33,34 +33,30 @@ const Badges = () => (
 const FeatureDemo = () => (
   <img
     className={styles.FeatureDemo}
-    width={1360}
-    height={560}
-    alt="Animated tour of console-table-printer features"
-    src={useBaseUrl("img/features-demo-v4.gif")}
+    width={560}
+    height={500}
+    alt="Animated demo: the same JSON data printed as a table in different styles"
+    src={useBaseUrl("img/features-demo-v5.gif")}
   />
 );
 
 const PageHeadLine = () => {
   return (
-    <>
-      <div className={styles.Headline}>
-        <div className={styles.HeadlineSub}>
-          <div className={styles.HeadlineIntro}>
-            <h1 className={styles.HeadlineText}>
-              <UnColoredText text="Print" />
-              <ColoredText text=" colorful Tables" />
-              <UnColoredText text=" on Console, directly from" />
-              <ColoredText text=" JSON string" />
-            </h1>
-            <GetStartedButton />
-            <Badges />
-          </div>
+    <div className={styles.Headline}>
+      <div className={styles.HeadlineSub}>
+        <div className={styles.HeadlineIntro}>
+          <h1 className={styles.HeadlineText}>
+            <UnColoredText text="Print" />
+            <ColoredText text=" colorful Tables" />
+            <UnColoredText text=" on Console, directly from" />
+            <ColoredText text=" JSON string" />
+          </h1>
+          <GetStartedButton />
+          <Badges />
         </div>
-      </div>
-      <div className={styles.DemoRow}>
         <FeatureDemo />
       </div>
-    </>
+    </div>
   );
 };
 
